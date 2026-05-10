@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kowsika Senthilkumar | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: black;
+            color: black;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+
+        header {
+            background: black;
+            color: white;
+            padding: 15px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* HERO */
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: #222;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        /* SECTION */
+
+        section {
+            padding: 70px 80px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: white;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            background: #eee;
+            text-align: center;
+        }
+
+        .skills h2 {
+            font-size: 35px;
+            margin-bottom: 30px;
+        }
+
+        .skill-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            border: 1px solid #222;
+            padding: 10px 25px;
+            background: white;
+            transition: 0.3s;
+        }
+
+        /* PROJECTS */
+
+        .projects {
+            background: white;
+        }
+
+        .projects h2 {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #f9f9f9;
+            padding: 25px;
+            border: 1px solid #ddd;
+            transition: 0.3s;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            background: #eee;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <h2>Kowsika</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <h1>Kowsika Senthilkumar</h1>
+
+        <p>MCA Student | Aspiring Software Developer</p>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am <b>Kowsika Senthilkumar</b>, an MCA student passionate about building
+            modern websites and intelligent software applications.
+            My interests include Web Development, Artificial Intelligence,
+            and creating user-friendly solutions.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section class="skills" id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skill-container">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Flutter</div>
+            <div class="skill">Php</div>
+            <div class="skill">Node js</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section class="projects" id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <h3>Bluetooth Controlling Robot</h3>
+                <p>Robot controlled using Arduino and Bluetooth module.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Cop Portal</h3>
+                <p>A web portal for police to maintain and manage records.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Senior Citizen Care Portal</h3>
+                <p>A Design Thinking project to help elderly people access support services.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact</h2>
+
+        <p>Email : kowsjani1986@gmail.com</p>
+        <p>Phone : +91 9342553390</p>
+        <p>Location : Tamil Nadu, India</p>
+
+    </section>
+
+
+    <footer>
+
+        <p>© 2026 Kowsika Senthilkumar | MCA Student</p>
+
+    </footer>
+
+
+    <script>
+
+        /* Skill hover effect */
+
+        let skills = document.querySelectorAll(".skill");
+
+        skills.forEach(function (skill) {
+
+            skill.addEventListener("mouseover", function () {
+                skill.style.background = "#111";
+                skill.style.color = "white";
+            });
+
+            skill.addEventListener("mouseout", function () {
+                skill.style.background = "white";
+                skill.style.color = "black";
+            });
+
+        });
+
+
+        /* Project hover */
+
+        let cards = document.querySelectorAll(".project-card");
+
+        cards.forEach(function (card) {
+
+            card.addEventListener("mouseover", function () {
+                card.style.transform = "scale(1.05)";
+            });
+
+            card.addEventListener("mouseout", function () {
+                card.style.transform = "scale(1)";
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>

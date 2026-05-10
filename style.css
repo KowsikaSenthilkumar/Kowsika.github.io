@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #f4f1ea;
+    color: #222;
+}
+
+
+/* HERO */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 90vh;
+}
+
+/* LEFT QUOTE */
+
+.hero-left {
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quote-box h2 {
+    font-size: 40px;
+    letter-spacing: 3px;
+    font-weight: 300;
+}
+
+
+/* CENTER */
+
+.hero-center {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-center h1 {
+    font-size: 80px;
+    color: white;
+    font-weight: 300;
+}
+
+.hero-center span {
+    font-style: italic;
+}
+
+
+/* RIGHT */
+
+.hero-right {
+    background: #222;
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-right p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero-right button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.hero-right button:hover {
+    background: white;
+    color: black;
+}
+
+
+/* PROJECT SECTION */
+
+.projects {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    padding: 80px 60px;
+    gap: 30px;
+    align-items: center;
+}
+
+.project-text h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.project-text span {
+    font-style: italic;
+}
+
+.project-text p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.project-big-text h1 {
+    font-size: 100px;
+    font-weight: 200;
+}
+
+
+/* QUOTE COLUMN */
+
+.project-quote {
+    background: #111;
+    color: white;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.project-quote p {
+    font-size: 24px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+
+/* SKILLS */
+
+.skills {
+    padding: 80px;
+    text-align: center;
+}
+
+.skills h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    border: 1px solid #222;
+    padding: 10px 25px;
+    font-size: 18px;
+}
+
+
+/* PROJECTS */
+
+.portfolio {
+    padding: 80px;
+    background: #eee;
+}
+
+.portfolio h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+}
+
+
+/* CONTACT */
+
+.contact {
+    padding: 80px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ddd;
+    font-size: 14px;
+}
